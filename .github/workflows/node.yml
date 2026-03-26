@@ -20,6 +20,6 @@ jobs:
 
       - name: Test server
         run: |
-        node server.js &
-        sleep 3
-        curl http://localhost:3000
+          node server.js &
+          sleep 3
+          curl http://localhost:3000
